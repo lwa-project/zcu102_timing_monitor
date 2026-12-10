@@ -1,5 +1,10 @@
-# KiCAD backups
-TimingMonitor/TimingMonitor-backups/
+# KiCAD local files
+*.kicad_prl
+fp-info-cache
+TimingMonitor-backups/
+Gerbers/
 
-# Gerber files
-TimingMonitor/Gerbers/
+# Routing local files
+*.dsn
+*.ses
+*.rules
